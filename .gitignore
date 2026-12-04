@@ -13,4 +13,5 @@
 .externalNativeBuild
 .cxx
 local.properties
+.env
  app/src/main/java/com/example/aichatbot/utilis/AppConstant.kt

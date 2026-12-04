@@ -2,7 +2,6 @@ package com.example.aichatbot.network
 
 import com.example.aichatbot.data.ChatRequest
 import com.example.aichatbot.data.ChatResponse
-import com.example.aichatbot.utilis.OPENAI_API_KEY
 import kotlinx.serialization.Serializable
 import retrofit2.Call
 import retrofit2.Response

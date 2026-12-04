@@ -1,13 +1,18 @@
 const { GoogleGenerativeAI } = require("@google/generative-ai");
 const express = require('express');
 const cors = require('cors');
+require('dotenv').config();
 
 const app = express();
 const port = process.env.PORT || 3000;
 
 // const { createFile } = require('./utils/createFile')
 // const { deleteFile } = require('./utils/deleteFile')
-const gemini = new GoogleGenerativeAI(process.env.GEMINI_API_KEY); // Use environment variable or your API key
+const geminiApiKey = process.env.GEMINI_API_KEY;
+if (!geminiApiKey) {
+    throw new Error('GEMINI_API_KEY must be configured');
+}
+const gemini = new GoogleGenerativeAI(process.env.GEMINI_API_KEY);
 
 const geminiConfig = {
     temperature: 0.9,
