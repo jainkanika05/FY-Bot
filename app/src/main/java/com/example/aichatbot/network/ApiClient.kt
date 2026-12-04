@@ -1,6 +1,6 @@
 package com.example.aichatbot.network
 
-import com.example.aichatbot.utilis.BASE_URL
+//import com.example.aichatbot.utilis.BASE_URL
 import retrofit2.Retrofit
 import retrofit2.converter.gson.GsonConverterFactory
 

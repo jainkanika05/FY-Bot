@@ -25,7 +25,6 @@ class MainActivity : ComponentActivity() {
                 Surface(modifier = Modifier.fillMaxSize(), color = MaterialTheme.colorScheme.background) {
                     val context = LocalContext.current
                     val chatViewModel: ChatBotViewModel = viewModel()
-
                     DisplayScreen(chatViewModel)
                 }
             }
